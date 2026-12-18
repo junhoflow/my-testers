@@ -214,5 +214,7 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
-  }
+  },
+  {"id": "jimin", "platform": "android", "profile": "Korean middle school student, 14, 2nd grade, reads Korean, first study app, reads little text and taps what stands out.", "goal": "Start studying, save one problem she could not solve, and look at it again.", "locale": "ko-KR", "geo": [37.5665, 126.978], "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.15, "theme": "light"}},
+  {"id": "dohyun", "platform": "android", "profile": "Korean high school student, 18, 3rd grade, reads Korean, preparing for the CSAT, impatient, compares with other timer apps.", "goal": "Time a study by subject, review wrong problems, and check today's records.", "locale": "ko-KR", "geo": [37.5665, 126.978], "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}}
 ]
